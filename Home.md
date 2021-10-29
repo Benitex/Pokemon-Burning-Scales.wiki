@@ -1,4 +1,4 @@
-# Home
+# Pokemon Burning Scales
 <img src="https://user-images.githubusercontent.com/64505839/126537600-ea1142b8-32a6-4646-a451-77852e4e190a.png" height="315px"/>
 
 ***
@@ -7,8 +7,6 @@
 1. <a href="#oqueé?">O que é Pokémon Burning Scales?</a>
 1. <a href="#história">História do Desenvolvimento</a>
 1. <a href="#versões">Versões Antigas</a>
-
-***
 
 ## <a name="oqueé">O que é Pokémon Burning Scales?</a>
 Pokemon Burning Scales é um fan game de Pokémon criado utilizando Pokémon Essentials v19.1 e RPG Maker XP e desenvolvido por [Benitex](https://github.com/Benitex). O jogo tem como foco uma história rica e na exploração de um pequeno mapa de mundo aberto cheio de sidequests.
