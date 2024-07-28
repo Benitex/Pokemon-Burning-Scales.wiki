@@ -59,10 +59,10 @@ Nessa parte da wiki estão armazenadas as duas primeiras demos do jogo, quando a
 
 Segunda demo do jogo, quando ainda se chamava Adventures Volcarona. Usava o Pokémon Essentials v18,1, gráficos da terceira geração e só uma versão inicial da cidade de Nimbasa e da Rota 4. Essa versão não é estável e possui muitos bugs corrigidos em versões posteriores.
 
-[Download](https://drive.google.com/file/d/1JKPGdxnHHTtSQhgqU9zHeUcvrHwpuH9Q/view?usp=sharing)
+[Download](https://www.dropbox.com/scl/fi/d76g485dfqhzm1djhzr22/Pokemon-Adventures-Volcarona-demo-2.1.zip?rlkey=azdcawfzltuixkupoe7lm096j&st=7nudmx1b&dl=0)
 
 ### Pokémon Adventures Volcarona Demo 1
 
 Primeira demo do jogo, quando ainda se chamava Adventures Volcarona, usava o Pokémon Essentials v18,1, gráficos da terceira geração e só possuía uma versão inicial da cidade de Nimbasa. Essa versão não é estável e possui muitos bugs corrigidos em versões posteriores.
 
-[Download](https://drive.google.com/file/d/169SbRV99BBBBhgU4jO6SFj3pl4fuLLKP/view?usp=sharing)
+[Download](https://www.dropbox.com/scl/fi/2z9tufsmwcfn40lpafuta/Pokemon-Adventures-Volcarona-demo-1.zip?rlkey=orgx2sxr35alscarhyulmpur7&st=s0lcw4ny&dl=0)
