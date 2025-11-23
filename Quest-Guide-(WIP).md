@@ -50,7 +50,7 @@ The Police Station is located on Oceanfront Street, between Gym Street and Narro
 
 ### How to make a specific club win the elections
 
-Voting for a Club is not enough to make it win the elections.
+Voting for a Club is not enough to make it win the elections. You can do the following before voting to make a specific club win.
 
 * The Dediê win by default.
 * The Hikers win if you join their club and complete their side quests (Vibravas infestation, Registering Route 4, and Wailord on the beach) before voting for them.
