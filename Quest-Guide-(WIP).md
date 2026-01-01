@@ -46,17 +46,12 @@ The Police Station is located on Oceanfront Street, between Gym Street and Narro
 
 ### How to get every Pandemonium form
 
-Charmader: Your first Pokémon, obtained in the intro.
-
-Digglet: During the Nimbasa tournament, at Nimbasa Park, it becomes available to be bought after buying any three Pokémon from the product seller. It's not available anywhere after the tournament.
-
-Yamask: Talk to Professor Juniper in her lab. See the [Find Professor Oak](#Find Professor Oak) quest to know where to find the professors.
-
-Puplin: Talk to Professor Juniper after exploring the Desert Resort (you need to find the suspicious rock in the Relic Castle).
-
-Absol: (Major spoiler) Relic Castle B7F, after defeating Anna.
-
-Volcarona: (Major spoiler) Volcarona's Chamber in Relic Castle B7F.
+* Charmader: Your first Pokémon, obtained in the intro.
+* Digglet: During the Nimbasa tournament, at Nimbasa Park, it becomes available to be bought after buying any three Pokémon from the product seller. It's not available anywhere after the tournament.
+* Yamask: Talk to Professor Juniper in her lab. See the [Find Professor Oak](#Find Professor Oak) quest to know where to find the professors.
+* Puplin: Talk to Professor Juniper after exploring the Desert Resort (you need to find the suspicious rock in the Relic Castle).
+* Absol: (Major spoiler) Relic Castle B7F, after defeating Anna.
+* Volcarona: (Major spoiler) Volcarona's Chamber in Relic Castle B7F.
 
 There's a secret section in the ending if you caught all Pandemonium Pokémon (there's no need to evolve them, or to get all Yamask variations).
 
