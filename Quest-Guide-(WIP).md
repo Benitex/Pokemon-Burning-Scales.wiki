@@ -46,7 +46,19 @@ The Police Station is located on Oceanfront Street, between Gym Street and Narro
 
 ### How to get every Pandemonium form
 
+Charmader: Your first Pokémon, obtained in the intro.
 
+Digglet: During the Nimbasa tournament, at Nimbasa Park, it becomes available to be bought after buying any three Pokémon from the product seller. It's not available anywhere after the tournament.
+
+Yamask: Talk to Professor Juniper in her lab. See the [Find Professor Oak](#Find Professor Oak) quest to know where to find the professors.
+
+Puplin: Talk to Professor Juniper after exploring the Desert Resort (you need to find the suspicious rock in the Relic Castle).
+
+Absol: (Major spoiler) Relic Castle B7F, after defeating Anna.
+
+Volcarona: (Major spoiler) Volcarona's Chamber in Relic Castle B7F.
+
+There's a secret section in the ending if you caught all Pandemonium Pokémon (there's no need to evolve them, or to get all Yamask variations).
 
 ### How to make a specific club win the elections
 
@@ -73,7 +85,11 @@ After you defeat the bikers on Route 4, go to Professor Juniper's lab and talk w
 ### How to get EV items, Move Tutors, TMs, and TRs
 
 You can buy EV items, exp candies, ability patches, and capsules for coins in the Game Corner.
+
 You can also maximize specific EVs in Join Avenue after defeating the Bikers.
+
 Move tutor moves are unlocked by talking to Professor Oak after defeating the Bikers. You can teach them in the Move Relearner menu in the Party screen.
+
 TMs are sold in the Join Avenue after first talking to Professor Oak.
+
 TRs are sold at the Battle Company on the 3rd floor, in Oceanfront Street in Castelia. You can buy held items on the 2nd floor.
