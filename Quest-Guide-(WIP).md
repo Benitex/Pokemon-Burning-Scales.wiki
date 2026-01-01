@@ -60,11 +60,20 @@ Voting for a Club is not enough to make it win the elections. You can do the fol
 
 ### How to unlock new shops at Join Avenue
 
-
+* Lottery: Available from the beginning.
+* Name Rater: Available from the beginning.
+* Day Care: Available after the end of the tournament in Nimbasa.
+* TM seller: Available after first talking to Professor Oak.
+* EV trainer: Available after defeating the Bikers.
 
 ### How to access boxes from the party screen
 
-
+After you defeat the bikers on Route 4, go to Professor Juniper's lab and talk with her. From then on, you'll be able to access boxes from the party menu by pressing the `SPECIAL` button (by default `D`).
 
 ### How to get EV items, Move Tutors, TMs, and TRs
 
+You can buy EV items, exp candies, ability patches, and capsules for coins in the Game Corner.
+You can also maximize specific EVs in Join Avenue after defeating the Bikers.
+Move tutor moves are unlocked by talking to Professor Oak after defeating the Bikers. You can teach them in the Move Relearner menu in the Party screen.
+TMs are sold in the Join Avenue after first talking to Professor Oak.
+TRs are sold at the Battle Company on the 3rd floor, in Oceanfront Street in Castelia. You can buy held items on the 2nd floor.
