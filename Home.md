@@ -6,6 +6,6 @@ Welcome to the Pokémon Burning Scales wiki! The wiki is currently being updated
 
 Here you can find:
 
-* A [Quest Guide](https://github.com/Benitex/Pokemon-Burning-Scales/wiki/Quest-Guide).
+* A [Quest Guide](https://github.com/Benitex/Pokemon-Burning-Scales/wiki/Quest-Guide-(WIP)).
 * [Encounter Locations](https://docs.google.com/spreadsheets/d/1AMKqiAs3-kX6ENomcbPptUb0TKXHCW05/edit?gid=983501023#gid=983501023).
 * Information about the [Development History](https://github.com/Benitex/Pokemon-Burning-Scales/wiki/Development-History).
